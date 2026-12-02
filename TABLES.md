@@ -1,0 +1,3003 @@
+# Tavern Table: the tables
+
+Every word the app can roll is in this file. All of it was written for Tavern Table; no names, places,
+creatures or text come from any published game or book.
+
+`tools/make_tables.py` turns this file into `src/tables.ts` and checks that every top line fits the front
+display. After editing, run it with `.tools/venv/bin/python tools/make_tables.py` and rebuild the app.
+
+**How a table works.** Each table has templates. `top` is the first line on the front display (it must fit
+70 pixels: the script says if one does not). `line` is the second line; the bar scrolls it when it is long.
+`gm` lines show only on the back display, for the game master. `{list}` is replaced by one entry of that
+list, rolled fresh. A table with several `top` blocks picks one block at random first (Rumor: about a person
+or about a place). Pressing OK keeps the top line and rolls everything else again.
+
+A list entry is used again only after at least half of its list has come up, so rolls rarely repeat.
+
+**Tone.** The app's Tone setting is Light, Both or Dark. An entry tagged `[light]` (silly, warm) is rolled only in
+Light and Both; one tagged `[dark]` (grim, eerie) only in Dark and Both; an untagged entry fits every tone. Every list
+keeps at least 8 entries in each tone (the script checks).
+
+## Name
+
+key: name | color: #FFD84A | note: first & last
+
+top: {given} {family}
+line: known as {nickname}
+gm: Voice: {voice}
+
+### given
+- Brisa
+- Oda
+- Tamsin
+- Wren
+- Hollis
+- Marek
+- Ysolde
+- Pell
+- Corvin
+- Ida
+- Fen
+- Rosk
+- Liesl
+- Bram
+- Nim
+- Ottoline
+- Garrick
+- Sefa
+- Tobin
+- Mirela
+- Dace
+- Junia
+- Albin
+- Ketter
+- Sabeth
+- Orrin
+- Vela
+- Petra
+- Lorcan
+- Edda
+- Quill
+- Rhosyn
+- Tiber
+- Anouk
+- Bede
+- Calla
+- Dunstan
+- Esme
+- Faro
+- Greta
+- Harlan
+- Ilse
+- Jory
+- Kesta
+- Linnet
+- Mott
+- Nessa
+- Oswin
+- Priya
+- Ruel
+- Saffi
+- Thorne
+- Ulla
+- Viggo
+- Willa
+- Zenna
+- Aldo
+- Brone
+- Cass
+- Dimitra
+- Emrys
+- Fliss
+- Gideon
+- Hesper
+- Iver
+- Jessa
+- Kit
+- Lark
+- Mabry
+- Noor
+- Tull
+- Bettany
+
+### family
+- Brackwater
+- Holloway
+- Thistledown
+- Marrow
+- Ashby
+- Coldiron
+- Fenwick
+- Greaves
+- Hartwell
+- Kettleby
+- Larkspur
+- Mossbank
+- Nettlefield
+- Oakhart
+- Pennycress
+- Tallow
+- Vane
+- Whitlock
+- Yarrow
+- Amberley
+- Blackthorn
+- Copperpot
+- Dunmore
+- Emberly
+- Flint
+- Hatch
+- Inchley
+- Jaggard
+- Kiln
+- Lowe
+- Nailor
+- Orchard
+- Pike
+- Quarry
+- Stoat
+- Thackery
+- Vellum
+- Wick
+- Ashgrove
+- Barrow
+- Candlewick
+- Drover
+- Furrow
+- Gristle
+- Hearth
+- Inkwell
+- Juniper
+- Knapp
+- Loam
+- Millstone
+- Nock
+- Oxley
+- Plum
+- Reedy
+- Sorrel
+- Tanner
+- Upwood
+- Wether
+- Crumb
+- Dapple
+- Fairlie
+- Goss
+- Hatchet
+- Kestrel
+- Lantry
+- Mudge
+- Nutley
+- Fennimore
+- Rushlight
+- Strand
+- Tumble
+- Wainwright
+
+### nickname
+- Two-Coats
+- Lucky
+- the Mule
+- Old Salt
+- Inkfinger
+- Half-Penny
+- the Quiet One
+- [light] Ladle
+- Soot
+- [light] Ten-Toes
+- Crow
+- the Widow's Son
+- [light] Barrel
+- Nettle
+- Sparks
+- Patch
+- Sunday
+- the Late
+- Owl
+- Bellows
+- Fishbone
+- Thimble
+- Mudlark
+- the Kind
+- [light] Gravy
+- Two-Knives
+- Hush
+- Copper
+- Lantern
+- [light] Biscuit
+- the Elder
+- [light] Pigeon
+- Grin
+- Tallyman
+- Rooftop
+- [light] Goose
+- Splinter
+- the Honest
+- Rattle
+- Pockets
+- Saint
+- Smoke
+- [light] Dimple
+- Ragged
+- [light] Wobble
+- Brass
+- [light] Snail
+- [light] Nightcap
+- [light] Button
+- the Unlucky
+- [dark] the Pale
+- [dark] Grave-Eyes
+- [dark] Coffin
+- [dark] the Drowned
+- [dark] Cinders
+- [dark] the Mourner
+- [dark] Nine-Nails
+- [dark] Graveside
+- [dark] Ashes
+- [dark] the Hollow
+- [dark] Black Tooth
+- [dark] Raven
+
+### voice
+- speaks very slowly, as if paying by the word
+- whispers everything, even good news
+- [light] laughs before reaching the punchline
+- turns every sentence into a question
+- never uses anyone's name
+- [light] talks to you as if you were six
+- [light] rolls every R like a drum
+- answers questions with other questions
+- sighs before speaking, every time
+- talks much too fast when nervous
+- [light] sings the ends of sentences
+- calls everyone "friend", warmly or not
+- clicks the tongue between thoughts
+- [light] speaks in the third person
+- [light] repeats the last word you said
+- loud enough for the whole room
+- polite to the point of discomfort
+- keeps losing the thread of a story
+- [light] quotes an old aunt constantly
+- deep, slow voice like a cellar door
+- [light] high, quick voice like a sparrow
+- [light] says "mark my words" far too often
+- never finishes a sentence
+- [light] describes everything as weather
+- [light] swears by saints nobody has heard of
+- counts on fingers while talking
+- drops into a whisper for numbers
+- talks with a pipe in the mouth
+- every story ends in a moral
+- [light] apologizes before saying anything
+- [dark] speaks as if reading out a will
+- [dark] a dry rasp, like a spade in earth
+- [dark] never blinks while talking
+- [dark] talks of the dead as if alive
+- [dark] smiles only at bad news
+- [dark] speaks softly, as at a sickbed
+- [dark] a hollow voice that echoes oddly
+- [dark] pauses as if someone else is talking
+- [dark] calls you by a name not your own
+- [dark] hums a funeral tune between words
+- [dark] makes every sentence sound like a threat
+- [dark] speaks of tomorrow as if it won't come
+- [dark] has a deep cough that never clears
+- [dark] lowers the voice whenever the dead come up
+
+## NPC
+
+key: char | color: #FF86B4 | note: who they are
+
+top: {role}
+line: {quirk}
+gm: Name: {given} {family}
+gm: Wants: {want}
+gm: Hides: {hides}
+
+### role
+- Retired lamplighter
+- Ferry pilot
+- [light] Traveling dentist
+- [light] Goat herder
+- Disgraced knight
+- Bell ringer
+- Rat catcher
+- Border guard
+- Candle maker
+- Gravedigger
+- Court musician
+- Street preacher
+- Map seller
+- [light] Ex-pirate cook
+- Tax collector
+- [light] Beekeeper
+- Wandering monk
+- Shipwright
+- Herbalist
+- Tavern bouncer
+- Toll keeper
+- Locksmith
+- Retired spy
+- Fortune teller
+- Junk dealer
+- Night watchman
+- Falconer
+- Scribe
+- Stable hand
+- Glassblower
+- Midwife
+- Wool merchant
+- [light] Puppeteer
+- Chimney sweep
+- [light] Hedge wizard
+- Bounty hunter
+- Miller
+- Lighthouse keeper
+- [light] Young alchemist
+- Cartographer
+- Old mercenary
+- Pickpocket
+- Barber surgeon
+- Pilgrim
+- Smuggler
+- Runaway heir
+- Dockhand
+- Tinker
+- Royal courier
+- Hermit
+- Butcher
+- [light] Mushroom forager
+- Gambler
+- Cobbler
+- Laundress
+- Archivist
+- Clockmaker
+- Exiled priest
+- Shepherd
+- Stonemason
+- Weaver
+- Card sharp
+- Fishmonger
+- Bridge builder
+- Rope maker
+- Village elder
+- [light] Retired jester
+- [light] Pie judge
+- [light] Goose keeper
+- [light] Failed poet
+- [light] Dance tutor
+- [light] Cheese taster
+- [light] Toad racer
+- [light] Pigeon postman
+- [light] Snail breeder
+- [light] Wig maker
+- [light] Polite ghost
+- [light] Lazy dragon tamer
+- [dark] Hangman
+- [dark] Coffin maker
+- [dark] Grave robber
+- [dark] Mourner for hire
+- [dark] Plague doctor
+- [dark] Witch hunter
+- [dark] Cult recruiter
+- [dark] Jailer
+- [dark] Poisoner
+- [dark] Crypt keeper
+- [dark] Sin eater
+- [dark] Pardon seller
+- [dark] Plague cart driver
+- [dark] Debt collector
+- [dark] Kinslayer
+- [dark] Inquisitor
+- [dark] Undertaker
+- [dark] Forger
+- [dark] Cursed knight
+- [dark] Hired blade
+- [dark] Black marketeer
+- [dark] Blackmailer
+- [dark] Exiled witch
+- [dark] Oathbreaker
+- [dark] Bodysnatcher
+- [dark] Restless ghost
+- [dark] Bandit chief
+- [dark] Informer
+- [dark] Dying old lord
+- [dark] Bone carver
+- [dark] Bog witch
+- [dark] Spymaster
+- [dark] Plague survivor
+- [dark] Army deserter
+- [dark] Cult defector
+
+### quirk
+- counts coins out loud
+- hums when lying
+- never sits with back to a door
+- [light] talks to a pet beetle
+- [light] gets every proverb slightly wrong
+- [light] is always eating something
+- sniffs every cup before drinking
+- [dark] collects other people's teeth
+- laughs at the wrong moments
+- keeps a list of enemies, in ink
+- will not say the moon's name
+- [light] wears three hats, one on top of another
+- taps the table twice before speaking
+- [light] names every horse they meet
+- [light] carries a chicken under one arm
+- keeps glancing at the door
+- writes down everything you say
+- [light] has a story about a cousin for everything
+- [light] polishes the same spoon all day
+- refuses to step on cracks
+- [light] blushes at the word "gold"
+- wears one glove, never says why
+- smells strongly of lavender
+- [light] whistles one tune, badly
+- bites coins to test them, even copper
+- [light] calls the weather "she"
+- [light] pockets the salt from every table
+- [light] is missing a tooth and shows it off
+- [light] carries a jar of buttons
+- [light] bows far too low
+- [dark] smiles when anyone mentions the fire
+- flinches at loud noises
+- [light] knits during conversations
+- cracks knuckles before any answer
+- has painted fingernails, all black
+- [dark] answers to a dead man's name
+- trades in riddles instead of coin
+- [light] keeps a live crab in a pocket
+- sleeps with eyes half open
+- is always cold, wrapped in shawls
+- remembers everyone's birthday
+- [light] sneezes when someone lies nearby
+- offers snuff to everyone
+- [light] has a hat with a bell on it
+- [light] insists on shaking hands twice
+- swears the war is still on
+- [light] cannot stop yawning
+- keeps a pressed flower in a book
+- spits before making a deal
+- tells everyone their fortune unasked
+- [dark] sings lullabies while sharpening a blade
+- [dark] still sets a place for a dead husband
+- [dark] forgives sins, charged by the hour
+- [dark] never lets anyone see their hands
+- [dark] smells faintly of grave dirt
+- [dark] counts the people in a room, then the exits
+- [dark] apologizes to someone who isn't there
+- [dark] carries a child's shoe everywhere
+- [dark] already wears mourning black for you
+- [dark] never says the names of the dead
+- [dark] knows things about you no one could know
+- [dark] smiles all the way through funerals
+- [dark] keeps a ledger of everyone they've buried
+- [dark] watches the graveyard from the window
+- [dark] coughs into a stained cloth
+- [dark] never once looks at the sick
+
+### want
+- to pay off a debt by the end of the week
+- a letter delivered, seal unbroken
+- [dark] the ones who let mother starve
+- to see the sea once before dying
+- [light] a cure for a sick goat
+- [dark] someone to die for the murder they did
+- [light] to win back a lost bet
+- a quiet place to hide for one night
+- a name cleared in the town records
+- a stolen ring returned, no questions
+- to learn to read
+- [light] a husband or wife, any will do
+- a guide over the mountain pass
+- proof that a ghost is real
+- [light] a recipe stolen from a rival
+- to be left alone, for once
+- the deed to an old mill
+- [light] a song written about them
+- passage on the next ship out
+- a lost brother found
+- to buy back a sold horse
+- a witness who will tell the truth
+- an apprentice who won't run off
+- to quit a job without being followed
+- a sword fixed by tomorrow
+- someone to taste the food first
+- a map to a place that isn't on maps
+- to become mayor
+- the location of a buried chest
+- [light] a dog that answers to its name
+- [dark] the man who drowned their son
+- [dark] one more night with the dead
+- [dark] a witness silenced before the trial
+- [dark] a grave dug, no questions
+- [dark] the sick walled in, to save the rest
+- [dark] a curse lifted from the firstborn
+- [dark] a hand to hold at the end
+- [dark] to leave the cult alive
+- [dark] the witch who took their voice
+- [dark] to be forgiven, by anyone
+- [dark] a body moved before dawn
+- [dark] to know who poisoned the well
+- [dark] their own child back, at any price
+
+### hides
+- is wanted in the next town
+- cannot read a word
+- owes money to the docks gang
+- is a noble in disguise
+- [dark] set the fire, then barred the doors
+- has a twin nobody knows about
+- is spying for the mayor
+- carries a stolen relic
+- faked their own death once
+- [light] is afraid of the dark
+- [dark] poisoned a rival, slowly
+- is not who they say they are
+- has a map sewn into a coat
+- broke an oath to a temple
+- is secretly very rich
+- [dark] knows where the missing child is
+- deserted from an army
+- sold the town's secrets once
+- [light] is in love with the innkeeper
+- [dark] sold the neighbors to inquisitors
+- [light] has never been in a fight
+- is being blackmailed
+- swapped places with a sibling
+- buried something in the orchard
+- cheats at cards, always
+- was cursed and believes it
+- is planning to leave tonight
+- writes the anonymous notes
+- lost the family fortune gambling
+- is much older than they look
+- [light] is terrified of chickens
+- [light] can't actually swim
+- [light] wrote the rude poem on the wall
+- [light] lost a duel to a goose
+- [dark] dug up their own grave: empty
+- [dark] buried a man still breathing
+- [dark] promised a firstborn to a witch
+- [dark] is the last of a burned cult
+- [dark] has been dead for a year
+- [dark] keeps a body in the ice house
+- [dark] traded a brother's life for theirs
+- [dark] let the plague in through the gate
+- [dark] let a friend drown
+- [dark] feeds something under the floor
+- [dark] turned away refugees who froze
+- [dark] gives the cult a name each winter
+
+## Tavern
+
+key: tavern | color: #FF9A40 | note: inn & keeper
+
+top: {tavern_word} {tavern_thing}
+line: {tavern_feature}
+gm: Keeper: {given}, {keeper}
+gm: Serving: {menu}
+gm: Tonight: {tonight}
+
+### tavern_word
+- Drowned
+- Gilded
+- Crooked
+- Sleeping
+- Laughing
+- Rusty
+- Silver
+- Wandering
+- Hungry
+- Broken
+- Lucky
+- Salted
+- Painted
+- Howling
+- Velvet
+- [light] Tipsy
+- Leaden
+- Lonely
+- Honest
+- Smoking
+- Grinning
+- Muddy
+- Copper
+- Leaping
+- Frozen
+- Ruddy
+- Blind
+- Merry
+- Creaking
+- Weeping
+- Golden
+- Patient
+- Thirsty
+- Stubborn
+- [light] Jolly
+- Wicked
+- Sunken
+- Mossy
+- Twisted
+- [light] Sheepish
+- Last
+- Second
+- Restless
+- Bold
+- [light] Squinting
+- [dark] Widowed
+- [dark] Mourning
+- [dark] Rotten
+- [dark] Black
+- [dark] Grim
+- [dark] Pale
+- [dark] Cursed
+- [dark] Starved
+
+### tavern_thing
+- Lantern
+- Eel
+- Goose
+- Anchor
+- Kettle
+- Stag
+- Barrel
+- Fiddle
+- Crown
+- Boot
+- Badger
+- Wheel
+- Lamb
+- Raven
+- Spoon
+- Candle
+- Hound
+- Oyster
+- Anvil
+- Mule
+- Harp
+- [light] Thimble
+- Pig
+- Ladle
+- Owl
+- Bell
+- Toad
+- Cart
+- Rooster
+- Shovel
+- [light] Kipper
+- Ferret
+- Sparrow
+- Cauldron
+- Flagon
+- Hammer
+- Moth
+- Plow
+- [light] Pickle
+- Gull
+- Hatchet
+- Trout
+- [light] Sock
+- Bucket
+- Herring
+- [dark] Skull
+- [dark] Pall
+- [dark] Coffin
+- [dark] Bier
+- [dark] Shroud
+
+### tavern_feature
+- a fire that never quite goes out
+- a bard who takes requests for coin
+- a floor that tilts toward the bar
+- [light] a stuffed bear wearing a hat
+- [light] a parrot that repeats secrets
+- tables carved with old names
+- a dartboard with a knife in it
+- a stage nobody dares to use
+- a wall of unpaid tabs
+- a cellar door with three locks
+- [light] dogs asleep under every table
+- a ship's figurehead over the bar
+- a back room that's always booked
+- a well in the middle of the room
+- windows painted shut
+- [dark] a portrait whose eyes are scratched out
+- a bell rung for every fight
+- [light] a sign: NO SINGING AFTER DARK
+- benches made from old boats
+- [light] a goat that wanders between tables
+- a fiddle hung on the wall, never played
+- [dark] a jar of teeth behind the bar
+- smoke so thick you can taste it
+- a board of jobs pinned up by the door
+- [dark] a chair nobody will sit in
+- [light] a cat that picks who gets served first
+- [light] a rope bridge to the upstairs rooms
+- [light] a sundial indoors, somehow working
+- [light] every mug a different shape
+- a tiny window into the kitchen
+- a map of the town with pins in it
+- a row of muddy boots by the door
+- a chess game nobody is playing
+- a mural of a battle nobody remembers
+- a trapdoor behind the bar
+- [dark] music from a room with no musicians
+- [light] a gong for ordering the next round
+- candles stuck in old bottles
+- a dog that guards the stairs
+- an empty birdcage, door open
+- [light] a wall of hunting trophies, all small
+- hooks for swords by the door
+- a rule board of twelve house rules
+- [light] a fishing net full of lost hats
+- a cracked mirror that hums
+- [dark] a coffin propped by the hearth, for luck
+- [dark] a bricked-up door that knocks back
+- [dark] a corner table kept for the dead
+- [dark] a black-edged list of the drowned
+- [dark] old stains scrubbed pale by the hearth
+- [dark] shutters nailed shut from outside
+- [dark] a bell that tolls when a guest dies
+- [dark] a cellar door chained from the inside
+- [dark] a mirror covered with black cloth
+- [dark] wolf skulls nailed above the door
+- [dark] candles lit for the missing, dozens
+- [dark] an iron cage hung by the sign, empty
+- [dark] a guest book full of crossed-out names
+- [dark] a boarded well that whispers
+- [dark] a hearth that smells of burned hair
+
+### keeper
+- deaf in one ear
+- a retired soldier
+- missing two fingers
+- always wiping one mug
+- knows every rumor
+- [dark] three times widowed
+- [light] an old actor, still acting
+- [light] terrified of rats
+- waters down the ale
+- runs a betting book
+- hums hymns all day
+- remembers every face
+- owes the landlord
+- secretly very kind
+- quick to throw you out
+- dreams of selling up
+- married to the cook
+- a reformed thief
+- [light] ducks under beams
+- too young for the job
+- [light] grows herbs on the roof
+- trusts no one with coin
+- gives credit to anyone
+- fears the attic ghost
+- [light] writes poems on menus
+- [dark] buried two wives
+- [dark] pays the cult for quiet
+- [dark] poisons the rich guests
+- [dark] talks to a dead son
+- [dark] an informer for the magistrate
+- [dark] in debt to the witch
+- [dark] never sleeps, never ages
+- [dark] informs on every guest
+- [dark] lost a child to the woods
+- [dark] robs guests who die
+- [dark] has the wasting cough
+- [dark] watches guests sleep
+
+### menu
+- eel pie and black ale
+- [light] honey mead, far too sweet
+- [light] turnip stew, served cold
+- smoked fish and hard bread
+- mutton with mint, burned
+- pickled eggs and cheap wine
+- hot cider, odd spice
+- [light] rabbit pie, mostly crust
+- goat cheese and crab apples
+- [light] sausages of uncertain meat
+- [light] the house red, which is brown
+- [light] pea soup thick as plaster
+- roast goose for the rich table
+- [light] porridge, all day long
+- fried onions and dark beer
+- [light] oysters, possibly fresh
+- plum brandy, very strong
+- barley soup with dumplings
+- spiced nuts and thin ale
+- trout from the river, bones in
+- seed cake and nettle tea
+- beef and dumplings, a feast
+- [light] a stew called "Yesterday"
+- milk punch with nutmeg
+- [light] mystery mushrooms on toast
+- [dark] black bread and grave-cold broth
+- [dark] stew from the last of the horses
+- [dark] funeral cakes, left over
+- [dark] wine from a drowned cellar
+- [dark] crow pie and bitter ale
+- [dark] thin gruel, rationed
+- [dark] blood pudding, still warm
+- [dark] ale that tastes of the bog
+- [dark] salt pork from the siege stores
+- [dark] bread blessed against fever
+- [dark] cold ham from last night's wake
+
+### tonight
+- [light] a wedding party gets rowdy
+- a stranger pays for every drink
+- the cook has walked out
+- a card game is going very wrong
+- a bard insults a local family
+- the guard are searching rooms
+- a pilgrim group needs beds
+- [light] the beer has run out
+- [light] an arm-wrestling contest, big prize
+- a fortune teller sets up shop
+- someone is found asleep in the cellar
+- a debt collector waits at the bar
+- a famous duelist drinks alone
+- the landlord comes to collect
+- a child is selling stolen maps
+- [light] there's a wake for someone alive
+- a storm traps everyone inside
+- two rival guilds share a table
+- the lights go out at midnight
+- [light] a lost dog won't leave the party
+- [light] a bet on who can stay awake longest
+- [light] a poet is reading, painfully
+- [light] a horse is loose in the yard
+- a merchant offers work, too well paid
+- someone asks for the party by name
+- [dark] a body is found in room three
+- [dark] the dead man's chair is set again
+- [dark] the plague bell rings outside
+- [dark] a funeral wake that nobody will name
+- [dark] wolves circle the yard
+- [dark] a scream upstairs, then nothing
+- [dark] a cult takes the back room
+- [dark] a widow waits for a drowned man
+- [dark] a child knocks, asking for mother
+- [dark] the lights go out: a guest is gone
+- [dark] every candle burns blue
+- [dark] a hooded rider asks who is dying
+
+## Rumor
+
+key: rumor | color: #C89CFF | note: talk of the town
+
+top: {rumor_who}
+line: {rumor_does}
+gm: Truth: {truth}
+gm: Heard from: {heard}
+
+top: {rumor_where}
+line: {rumor_happens}
+gm: Truth: {truth}
+gm: Heard from: {heard}
+
+### rumor_who
+- The miller's widow
+- The new priest
+- A one-eyed sailor
+- The mayor
+- The blacksmith
+- A traveling bard
+- [light] The baker's son
+- The old hermit
+- The night watch
+- A masked stranger
+- The tax collector
+- The healer
+- The ferryman
+- Twin sisters
+- The innkeeper
+- An old captain
+- The magistrate
+- [light] A goat herder
+- The schoolteacher
+- The gravedigger
+- A rich widower
+- [light] The town drunk
+- The headwoman
+- The stable boy
+- A tinker family
+- The bell ringer
+- [light] The fishwife
+- The tailor
+- A young knight
+- The candle maker
+- A wandering monk
+- The apothecary
+- [dark] The almoner
+- [dark] The plague doctor
+- [dark] The widow in black
+- [dark] A grave robber
+- [dark] A cult elder
+- [dark] The moneylender
+- [dark] The witch's son
+- [dark] The drowned girl
+- [dark] The kind old abbot
+- [dark] The dead mayor
+- [dark] A pale child
+- [dark] The witch hunter
+- [dark] A lone survivor
+- [dark] The undertaker
+- [dark] A hooded mourner
+- [dark] The inquisitor
+- [dark] A bog witch
+- [dark] The sin eater
+
+### rumor_does
+- pays in coins nobody has seen before
+- was seen digging at midnight
+- has not aged a day in thirty years
+- is two people sharing one name
+- keeps a wolf in the cellar
+- talks to the crows, and they answer
+- [light] won the house in a card game
+- [light] is buying up every boat in town
+- was married before, far away
+- writes letters to a dead king
+- left town for a week and won't say why
+- has a fortune hidden in the walls
+- once killed a man for a pie
+- [dark] never casts a shadow at noon
+- is planning to run off with the tithe
+- can't cross running water
+- [dark] bought six coffins before the fever came
+- is secretly a famous outlaw
+- knows the way into the old tunnels
+- keeps waking up in the forest
+- [dark] sold a soul and wants it back
+- is the real heir to the manor
+- [dark] poisoned the last mayor
+- hides refugees in the loft
+- has a map of the abbey vaults
+- [light] is courting three people at once
+- saw the beast and lived
+- burned the old library
+- is learning forbidden magic
+- will pay anyone to bring back a ring
+- has been sending letters to an enemy
+- found something odd in the river
+- [light] trains geese for the army
+- [light] has been banned from the bakery
+- [light] talks in rhyme after two ales
+- [light] owns forty cats and names them all
+- [dark] drowned once, and walked out of the river
+- [dark] sells the names of debtors to the cult
+- [dark] feeds the wolves at the edge of town
+- [dark] gets letters from a wife they buried
+- [dark] has a child nobody has ever seen
+- [dark] pays the gravedigger for every body
+- [dark] sold their own name to a witch
+- [dark] poisoned the well to buy the land cheap
+- [dark] caught the plague and got better, too fast
+- [dark] keeps a room nobody comes out of
+- [dark] owes the cult a life
+- [dark] burned the old priest and took the chapel
+- [dark] lets the poor starve so the rich can eat
+
+### rumor_where
+- The old mill
+- The lighthouse
+- The north road
+- The abbey well
+- [dark] The graveyard
+- The bell tower
+- The salt mine
+- The ruined keep
+- The river ford
+- The orchard
+- The boarded-up inn
+- The standing stones
+- The east bridge
+- The market square
+- The marsh path
+- The manor house
+- [dark] The hanging tree
+- The quarry
+- The fishing docks
+- [dark] The burned farm
+- The old barracks
+- The town gate
+- The stone circle
+- The sunken chapel
+- The hill fort
+- [dark] The haunted wood
+- The cellar tunnels
+- The empty school
+- [light] The pie shop
+- [light] The duck pond
+- [light] The goat shed
+- [dark] The plague pit
+- [dark] The debtors' prison
+- [dark] The witch's hut
+- [dark] The family crypt
+- [dark] The black pool
+- [dark] The old poorhouse
+- [dark] The wolf den
+- [dark] The battlefield
+- [dark] The mourners' path
+- [dark] The drowned village
+- [dark] The burning ground
+- [dark] The sealed tomb
+
+### rumor_happens
+- hums when the moon is full
+- has a door that wasn't there last year
+- [light] is where the missing sheep go
+- was built on top of a temple
+- has lights in it after midnight
+- [dark] is cursed: three people fell ill there
+- hides smugglers' goods
+- will be torn down next month
+- [light] has a ghost who asks for bread
+- is where the old king is buried
+- floods with water that tastes of salt
+- has gold under the floor
+- is being watched by soldiers
+- echoes with singing at dawn
+- was sold to a stranger for a song
+- has a tunnel to the river
+- smells of roses, always
+- grew a new tree overnight
+- is where the bandits meet
+- has a bell that rings by itself
+- is closed by order of the mayor
+- swallowed a cart and horse
+- [light] is where lovers leave secret notes
+- has a hermit living in it now
+- [light] is guarded by a very large dog
+- was struck by lightning twice
+- is where a duel will happen tonight
+- holds a map scratched into the stone
+- [light] has a goose that charges a toll
+- [light] is where the bakers hold their duels
+- [light] has the best echo for singing
+- [dark] is where the plague dead were buried, unblessed
+- [dark] has fresh graves nobody dug
+- [dark] is where the plague began
+- [dark] has a well full of old bones
+- [dark] takes a child every seventh winter
+- [dark] is where the cult meets at new moon
+- [dark] has a door that is warm, like skin
+- [dark] is where the lord's men did the killing
+- [dark] is where the bodies wash up
+- [dark] pays the cult in travelers
+- [dark] burned with the family still inside
+- [dark] is where the town left its sick to die
+- [dark] is where the wolves bring their kills
+- [dark] holds a coffin scratched on the inside
+
+### truth
+- true, all of it
+- true, but years out of date
+- half true: the details are wrong
+- a lie spread by a jealous rival
+- true, and worse than it sounds
+- false, but someone wants it believed
+- true, and the guard already know
+- [light] a misunderstanding about a pig
+- true, but it's a trap
+- [light] false: a children's game gone too far
+- true, and it's not the only one
+- [light] a joke that got out of hand
+- [light] true, but only on feast days
+- the opposite of what really happened
+- true, and the source is in danger
+- [light] false, made up by a bored bard
+- mostly true, and very useful
+- true, but it's about someone else
+- false, a cover for something worse
+- nobody knows, not even the source
+- [dark] true, and the source is already dead
+- [dark] true, and someone will die for it
+- [dark] false: spread by the real killer
+- [dark] true, but the dead tell it differently
+- [dark] a deathbed confession, twisted
+- [dark] true, and the priest blessed it
+- [dark] false, but the mob believes it
+- [dark] true, and the cult wants it known
+- [dark] true, and the teller has vanished
+- [dark] true, and the whole town helped
+
+### heard
+- a drunk at the bar
+- [light] a child selling apples
+- the innkeeper, in a whisper
+- a priest after prayers
+- a merchant's guard
+- graffiti on a wall
+- a letter left on a table
+- [light] two washerwomen arguing
+- a beggar, for a coin
+- a guard off duty
+- [light] a bard's new song
+- [dark] a dying man
+- [light] the town crier, by mistake
+- a fortune teller
+- a note in a returned book
+- a stable hand
+- a sailor on leave
+- a rival adventurer
+- the mayor's own servant
+- [light] a talking bird
+- [dark] a drowned sailor, before the end
+- [dark] the gravedigger, at work
+- [dark] a ghost at the crossroads
+- [dark] a plague doctor, masked
+- [dark] a prisoner through the bars
+- [dark] a widow at a fresh grave
+- [dark] words carved on a coffin lid
+- [dark] a cultist on the run
+- [dark] a voice from the well
+- [dark] a letter on a dead man
+
+## Weather
+
+key: weather | color: #62BCFF | note: sky & signs
+
+top: {sky}
+line: {sign}
+gm: Later: {later}
+gm: Locals say: {omen}
+
+### sky
+- Cold drizzle
+- Clear and bright
+- Thick fog
+- Heavy rain
+- Light snow
+- Blizzard
+- Hot and still
+- Gray and gloomy
+- Thunderstorm
+- Hailstorm
+- Fine mist
+- Gale force winds
+- Warm sunshine
+- Frost at dawn
+- Sleet
+- Muggy and damp
+- Bitter cold
+- Patchy cloud
+- Spring showers
+- Red sky
+- Dry and dusty
+- Freezing fog
+- Sun through rain
+- Low cloud
+- Steady snowfall
+- Crisp and clear
+- Sticky heat
+- Rolling thunder
+- Soft rain
+- Icy wind
+- Golden haze
+- Black clouds
+- Hard frost
+- Fresh breeze
+- Sudden squall
+- Heat haze
+- Drifting smoke
+- Silver moonlight
+- Pale sunrise
+- Strange green sky
+- [dark] Ash falling
+- [dark] Blood-red moon
+- [dark] Dead calm
+- [dark] Black rain
+- [dark] Endless dusk
+
+### sign
+- the wind smells of iron
+- birds have gone quiet
+- smoke hangs low over the roofs
+- the river is running high
+- dogs won't stop barking
+- the wind is from the east
+- not a breath of wind
+- puddles freeze at the edges
+- [light] cows lie down in the fields
+- [light] a rainbow over the hills
+- the roads turn to mud
+- mosquitoes everywhere
+- the bells sound muffled
+- gulls have come inland
+- old wounds ache
+- the well water tastes odd
+- [light] frogs croak all day
+- the moon has a ring round it
+- leaves show their pale sides
+- everyone is indoors early
+- crows gather on the roofs
+- distant fires on the hills
+- the air crackles
+- the horses are restless
+- spiders spin thick webs
+- the stars are very bright
+- ash in the wind, from somewhere
+- the sun looks too small
+- [light] fish jump in the river
+- [light] a sweet smell in the air
+- [dark] wet footprints, nobody around
+- the chimneys won't draw
+- [dark] children are singing old songs
+- [dark] the shadows look too long
+- mist creeps up from the marsh
+- [light] the geese are walking, not flying
+- [light] every cat is up on a roof
+- [dark] a dead bird on every doorstep
+- [dark] the bell tolls once, by itself
+- [dark] graves have sunk in the night
+- [dark] the milk curdles in the pail
+- [dark] every dog howls at once
+- [dark] frost forms in the shape of hands
+- [dark] the river runs dark and silent
+- [dark] flies gather on the doors
+- [dark] black feathers fall from a clear sky
+- [dark] candles gutter with no draft
+- [dark] something taps at windows at dusk
+- [dark] the smell of a fresh-dug grave
+- [dark] moths cover every lantern
+- [dark] nobody's breath shows in the cold
+- [dark] the church bell tolls once, by itself
+
+### later
+- clears by evening
+- gets worse after dark
+- fog by dawn
+- the same for three days
+- turns bitterly cold tonight
+- a storm by morning
+- [light] warms up nicely
+- rain all night
+- snow before sunrise
+- calm, then a gale
+- the river floods tomorrow
+- [light] a fine day follows
+- thunder around midnight
+- wind drops to nothing
+- [light] heavy dew, then sun
+- [light] clouds part for a red sunset
+- [dark] a killing frost by dawn
+- [dark] fog that won't lift for days
+- [dark] floods take the low graves
+- [dark] a storm that tears off roofs
+- [dark] snow deep enough to bury a cart
+- [dark] darkness at noon
+- [dark] the coldest night in memory
+- [dark] the river freezes solid
+
+### omen
+- [light] a good day for a wedding
+- don't start a journey today
+- [dark] the dead walk on days like this
+- [light] lucky for gamblers
+- a stranger will bring news
+- keep the fires burning
+- [light] bad for fishing, good for lies
+- [light] someone in town will fall in love
+- the old gods are restless
+- [light] the milk will turn sour
+- a fine day to sign a contract
+- beware of black dogs
+- the bees will swarm
+- it's bad luck to whistle
+- [light] someone will find a coin
+- the harvest will be good
+- the mountain is angry
+- a child will be born at midnight
+- the wells will run dry
+- an old debt will be paid
+- [dark] the river wants a gift
+- [light] it's lucky to be kind today
+- [dark] the ghost on the hill will walk
+- [light] keep your boots by the door
+- [dark] someone will be buried by Sunday
+- [dark] count your children at dusk
+- [dark] the gravedigger will be busy
+- [dark] don't answer a knock after dark
+- [dark] the plague rides on this wind
+- [dark] a widow will be made tonight
+- [dark] cover the mirrors in the house
+- [dark] the crows know a name today
+
+## Loot
+
+key: loot | color: #6CE08A | note: what you found
+
+top: {item}
+line: {loot_detail}
+gm: Worth: {worth}
+gm: Secret: {loot_secret}
+
+### item
+- Brass compass
+- Silver locket
+- Bone dice
+- Wooden flute
+- Iron key
+- Glass eye
+- Copper bracelet
+- Leather journal
+- Tin whistle
+- Velvet pouch
+- Jade figurine
+- Pewter mug
+- Lacquered box
+- Hunting horn
+- Ivory comb
+- Rusty dagger
+- Pocket watch
+- Signet ring
+- Painted mask
+- Silk scarf
+- Bottle of ink
+- Silver spoon
+- Bronze mirror
+- Carved pipe
+- Small hourglass
+- Map fragment
+- Feathered cap
+- Wax-sealed letter
+- Crystal vial
+- Jeweled hairpin
+- Lucky coin
+- Old spyglass
+- Toy soldier
+- Stone amulet
+- Lantern lens
+- Fishing hook
+- Deck of cards
+- Gold tooth
+- Embroidered glove
+- Music box
+- Iron horseshoe
+- Ceramic owl
+- Lock of hair
+- Dried flower
+- Clay whistle
+- Prayer beads
+- Chess knight
+- Tinderbox
+- Blue candle
+- Bag of seeds
+- Wooden puppet
+- Rabbit's foot
+- Antler knife
+- Wedding ring
+- Sealed jar
+- Glass marble
+- Brass bell
+- Small portrait
+- Fox fur hat
+- Bag of marbles
+- [dark] Coffin nail
+- [dark] Mourning brooch
+- [dark] Bone flute
+- [dark] Child's shoe
+- [dark] Rusty manacles
+- [dark] Plague mask
+
+### loot_detail
+- engraved with a stranger's name
+- still warm to the touch
+- [light] smells faintly of oranges
+- wrapped in a page torn from a diary
+- with a tiny crack down one side
+- stamped with a royal crest
+- much heavier than it looks
+- covered in fine scratches
+- with a hidden compartment
+- [dark] stained with something dark
+- with initials scratched off
+- wrapped in a silk ribbon
+- tied to a note: FOR THE SECOND SON
+- newer than it should be
+- with dried mud in every groove
+- humming very softly
+- that rattles when shaken
+- [light] decorated with tiny painted birds
+- marked with a guild sign
+- [light] with a price tag still on it
+- cold no matter what
+- missing a matching piece
+- [light] with teeth marks on it
+- wet, though it's been in a dry box
+- carved with a map of somewhere
+- that someone has clearly repaired
+- that glints in the dark
+- with a date from a hundred years ago
+- that smells of the sea
+- with a lock of hair inside
+- with a coded message underneath
+- [dark] engraved with a family's death sentence
+- polished smooth by many hands
+- [dark] with a bloodstain that won't wash off
+- that turns slightly by itself
+- with a name you recognize on it
+- packed in straw, with care
+- [light] in a box far too big for it
+- [light] that whistles in the wind
+- with a tiny hole drilled through
+- [dark] taken from a dead man's pocket
+- [dark] dug up from a fresh grave
+- [dark] wrapped in a burial shroud
+- [dark] that smells of a sickroom
+- [dark] with a name and a date of death
+- [dark] scratched with the words HELP ME
+- [dark] found clutched in a cold hand
+- [dark] with a tiny skull carved inside
+- [dark] that whispers the names of the dead
+- [dark] with soot from a burned house
+- [dark] bought with a betrayed friend's life
+- [dark] marked with a cult's black sign
+- [dark] that someone was buried with
+- [dark] smelling of river mud and rot
+- [dark] with a child's name scratched in
+- [dark] damp, as if from a tomb
+- [dark] taken from a burned family's ashes
+- [dark] with a crack shaped like a face
+
+### worth
+- a few copper
+- [light] a good meal and a bed
+- a week's wages
+- a month's rent
+- a fine horse
+- more than the party owns
+- nothing, but someone wants it badly
+- a small fortune to the right buyer
+- [light] one silver, haggled hard
+- a favor from a noble
+- a lifetime of trouble
+- [light] enough for a round of drinks
+- a year's taxes for a village
+- twice what the seller asks
+- whatever the fence will pay
+- priceless to one family
+- [dark] the price of a funeral
+- [dark] enough to have someone killed
+- [dark] a debt that ends in a grave
+- [dark] a widow's last savings
+- [dark] blood money, and it shows
+- [dark] a village's winter bread, stolen
+- [dark] a magistrate's bribe
+- [dark] a soul, says the witch
+
+### loot_secret
+- nothing: it's just well made
+- it glows near running water
+- [light] it's cursed: the bearer can't whisper
+- it belonged to a famous thief
+- its owner is coming for it
+- it opens a door in the old keep
+- it's a forgery, a very good one
+- it's one of a set of seven
+- it shows the way home when spun
+- it whispers at midnight
+- it's stolen from the temple
+- it's warm when danger is near
+- whoever holds it can't lie
+- the guards are looking for it
+- a witch would trade a lot for it
+- [light] it brings bad luck at cards
+- [dark] a ghost is tied to it
+- [dark] it's evidence in a murder
+- it was meant as a gift
+- a noble lost it and is ashamed
+- it holds a tiny map inside
+- [light] it sings when held by the rightful owner
+- [light] animals trust whoever carries it
+- [light] it gets heavier with every lie told
+- [dark] it was taken from a tomb, and missed
+- [dark] the last three owners died young
+- [dark] it slowly turns its owner cruel
+- [dark] a lost soul is trapped inside
+- [dark] the cult will kill to get it back
+- [dark] it was taken off a murdered pilgrim
+- [dark] death follows it, one owner a year
+- [dark] it was paid as a murder fee
+- [dark] whoever owns it hears the dead
+- [dark] it was buried with a witch
+
+## Trouble
+
+key: trouble | color: #FF5060 | note: things go wrong
+
+top: {trouble}
+line: {twist}
+gm: Behind it: {behind}
+
+### trouble
+- Bridge washed out
+- Horse goes lame
+- Fire in the market
+- Guards at the gate
+- Wrong man arrested
+- Rival party arrives
+- Purse stolen
+- A storm rolls in
+- The guide vanishes
+- Cart blocks the road
+- Food has gone bad
+- Ambush in the trees
+- [dark] A friend is poisoned
+- The map is wrong
+- A riot in the square
+- Prices tripled
+- Lost in the fog
+- [dark] A child goes missing
+- [light] The inn is full
+- A duel challenge
+- Tax collectors arrive
+- [dark] Plague notice posted
+- The ferry has sunk
+- You are wanted
+- A wheel breaks
+- Town is sealed
+- Old enemy returns
+- The weapon snaps
+- The patron won't pay
+- [dark] A curse takes hold
+- Wolves at night
+- A funeral in the way
+- [light] Wrong delivery
+- [light] Boots fall apart
+- Thief in the party
+- Fake coins in the pot
+- The well is dry
+- Bells ring alarm
+- A cart overturns
+- Dogs track the party
+- Locked out at night
+- Mistaken identity
+- The tavern is on fire
+- A spy is spotted
+- A sky full of crows
+- A bridge toll doubles
+- The lantern goes out
+- A strange illness
+- A noble's insult
+- [dark] A mob with torches
+- [light] A goose attacks
+- [light] A pig gets loose
+- [light] A bard follows you
+- [light] Breeches split
+- [dark] A body in the well
+- [dark] The plague cart
+- [dark] The dead rise
+- [dark] Mercy refused
+- [dark] The graves are open
+- [dark] Taken by a cult
+- [dark] The ferryman is dead
+- [dark] A massacre found
+- [dark] Blood on the step
+- [dark] A friend is taken
+- [dark] The town turns
+- [dark] Fever in the party
+- [dark] Sold out for coin
+- [dark] A witch burning
+- [dark] Every dog is dead
+- [dark] A village burned out
+- [dark] Starving wolves
+- [dark] A ransom demand
+- [dark] Black sails offshore
+- [dark] The guide is killed
+- [dark] Food runs out
+- [dark] The well is poisoned
+- [dark] A grave is robbed
+
+### twist
+- and someone is blaming you
+- and it was no accident
+- and a child saw everything
+- and the price just doubled
+- and the guards are in on it
+- and it's happened before
+- and a stranger offers to help, for a price
+- and it's all over town by noon
+- and someone you trust is lying
+- and there's a reward for fixing it
+- and it's only getting worse
+- and an old friend is involved
+- and the clock is ticking: one hour
+- and the weather is turning
+- and nobody will talk about it
+- and the locals think it's a sign
+- and a rival is watching
+- and it costs someone their job
+- [light] and the wrong person gets the credit
+- and something valuable is lost
+- and a letter arrives about it
+- and someone recognizes your face
+- and a bell starts ringing
+- and the innkeeper knows more
+- and it's a holy day
+- and someone is hurt
+- and there is a witness, terrified
+- and it smells like magic
+- [light] and a dog will not stop barking
+- and you were warned about this
+- [light] and a goose is somehow involved
+- [light] and your mother would be ashamed
+- [light] and the bard is writing a song about it
+- [light] and it's the mayor's birthday
+- [dark] and someone will die by morning
+- [dark] and the dead are watching
+- [dark] and the body is still warm
+- [dark] and the only cure costs a life
+- [dark] and the victim was the worse of them
+- [dark] and the plague has come with it
+- [dark] and the cult wanted this to happen
+- [dark] and a grave has been dug for you
+- [dark] and you caused it, without knowing
+- [dark] and the town wants you to finish it
+- [dark] and nobody who saw it survived
+- [dark] and the wolves have caught the scent
+- [dark] and the last one who fixed it vanished
+- [dark] and saving one dooms the rest
+- [dark] and it's the third death this week
+- [dark] and the priest refuses to come
+- [dark] and someone you love is next
+- [dark] and a curse is spreading with it
+
+### behind
+- a jealous guild master
+- nobody: just bad luck
+- an old friend of the party
+- a bored young noble
+- smugglers protecting a route
+- a priest testing the faithful
+- a merchant cutting costs
+- [dark] the town council, all of them
+- the mayor's ambitious deputy
+- [light] a gang of clever children
+- a rival adventuring party
+- a witch owed a favor
+- a debt collector
+- a heartbroken lover
+- the town council, quietly
+- [dark] a hungry beast
+- a soldier who deserted
+- a con artist and three helpers
+- [light] the victim, for the insurance
+- [light] a cult that meets on Tuesdays
+- a spy from across the border
+- [light] the weather, truly
+- a forgotten family feud
+- a lord who wants the land
+- an apprentice gone too far
+- [dark] a widow's curse
+- [dark] a drowned woman's ghost
+- [dark] a cult of the drowned god
+- [dark] a plague doctor's experiment
+- [dark] a lord who feeds the wolves
+- [dark] the town, to bury a secret
+- [dark] a witch paid in names
+- [dark] the party's own patron
+- [dark] something under the chapel
+- [dark] a killer posing as the healer
+- [dark] a debt owed to the dead
+- [dark] the kind old priest
+- [dark] a child that is not a child
+- [dark] the thing in the marsh
+
+## Road
+
+key: road | color: #40E0D0 | note: met on the way
+
+top: {road_who}
+line: {road_doing}
+gm: Really: {really}
+gm: Mood: {mood}
+
+### road_who
+- A lost courier
+- Pilgrims singing
+- A tinker's cart
+- Three soldiers
+- A riderless horse
+- A limping wolf
+- A crying child
+- A merchant caravan
+- An old woman
+- A wedding party
+- A runaway bride
+- A wounded knight
+- Two farmers
+- A traveling circus
+- [light] A hermit and goat
+- A gang of youths
+- A tax collector
+- [light] A herd of sheep
+- A blind fiddler
+- A broken carriage
+- [light] Peddler with a bear
+- A priest on a mule
+- Escaped prisoners
+- A royal messenger
+- A family on the move
+- [light] A drunk on a donkey
+- A lone archer
+- A fortune teller
+- Bounty hunters
+- A hunting party
+- A sleepwalker
+- [light] A boy with a kite
+- A sick traveler
+- [dark] A funeral march
+- [light] A talking crow
+- A herbalist
+- [dark] Masked riders
+- A lost dog
+- [light] A cheese seller
+- A shepherd girl
+- [dark] Starving refugees
+- [dark] A plague cart
+- [dark] A pale rider
+- [dark] A weeping widow
+- [dark] A gravedigger
+- [dark] Witch hunters
+- [dark] A lone mourner
+- [dark] A burned-out wagon
+- [dark] A dying soldier
+- [dark] A cult procession
+- [dark] A child in white
+- [dark] Starving wolves
+- [dark] Body snatchers
+- [dark] A coffin cart
+- [dark] Marsh lights
+- [dark] A hooded beggar
+- [dark] The plague doctor
+- [dark] A plague doctor
+- [dark] Folk fleeing a fire
+
+### road_doing
+- asking for directions
+- arguing over a map
+- blocking the road
+- selling something too cheap
+- running from something
+- waiting for someone else
+- digging by the roadside
+- asking for an escort
+- [light] singing loudly, off key
+- [dark] lying very still
+- offering a ride
+- burying something
+- looking for a lost ring
+- trying to fix a wheel
+- counting coins on a rock
+- following the party at a distance
+- asking for a fair trade
+- warning of danger ahead
+- [light] picking berries, very slowly
+- [light] arguing with a tree
+- begging for water
+- [light] painting the view
+- [light] fishing in a puddle
+- setting up camp in the road
+- shouting for help
+- [light] cooking something that smells wonderful
+- reading a letter, and weeping
+- collecting a toll that isn't real
+- hunting for a white stag
+- pretending not to see you
+- [dark] digging a grave by the road
+- [dark] dragging a heavy sack, dripping
+- [dark] praying over a fresh grave
+- [dark] burying something by the road
+- [dark] burning a dead man's things
+- [dark] weeping over a dead horse
+- [dark] counting heads, and coming up short
+- [dark] chalking marks on the milestones
+- [dark] walking backwards, eyes shut
+- [dark] waiting for the dead to rise
+- [dark] carrying a small coffin
+- [dark] calling a name into the woods
+- [dark] feeding crows from a sack
+- [dark] tying charms to every tree
+
+### really
+- exactly what it seems
+- a trap set by bandits
+- a test from a local lord
+- spying for a rival
+- a lost noble in disguise
+- [dark] a ghost repeating its last day
+- running from a debt
+- a friend of a friend
+- carrying something stolen
+- [dark] bait for something hungry
+- a messenger with the wrong letter
+- [light] a fairy prank
+- looking for the party, by name
+- an omen of things to come
+- a decoy for the real threat
+- desperate and honest
+- in the pay of the guard
+- trying to start a new life
+- under a curse, needing help
+- the start of a bigger story
+- [light] a lost actor still in costume
+- [light] a very bad liar
+- [light] practicing for a play
+- [dark] a corpse that doesn't know it yet
+- [dark] a cultist choosing an offering
+- [dark] a murderer fleeing the rope
+- [dark] carrying the plague, unaware
+- [dark] a witch in a borrowed body
+- [dark] a lure for the body snatchers
+- [dark] marked for death by a curse
+- [dark] the last of a murdered family
+- [dark] a scout for something in the woods
+
+### mood
+- friendly
+- wary
+- desperate
+- hostile
+- [light] curious
+- frightened
+- [light] cheerful
+- suspicious
+- in a hurry
+- exhausted
+- sly
+- grateful
+- [light] giddy
+- [light] chatty
+- [dark] grieving
+- [dark] murderous
+- [dark] haunted
+- [dark] hollow
+- [dark] vengeful
+- [dark] despairing
+
+## Shop
+
+key: shop | color: #B8E04A | note: wares & owner
+
+top: {shop}
+line: {shop_sells}
+gm: Owner: {given}, {shop_owner}
+gm: Catch: {shop_catch}
+
+### shop
+- Candle maker
+- Rope walk
+- Pawnbroker
+- Map shop
+- Spice stall
+- Bookbinder
+- Apothecary
+- Cobbler
+- Hat shop
+- Bone carver
+- Glassblower
+- Junk stall
+- Tanner
+- Tea house
+- Locksmith
+- Tinker's cart
+- Cheese cellar
+- Bakery
+- Fishmonger
+- Armorer
+- Saddler
+- [light] Wig maker
+- Clock mender
+- Potter
+- Lamp shop
+- [light] Toy maker
+- Dye works
+- [light] Button stall
+- Chandler
+- Herb stall
+- Weaver
+- Sign painter
+- Basket maker
+- Bell foundry
+- Pie shop
+- Barber
+- Mask maker
+- Bait and tackle
+- Tailor
+- [light] Kite maker
+- [dark] Coffin maker
+- [dark] Undertaker
+- [dark] Bone shop
+- [dark] Relic dealer
+
+### shop_sells
+- [light] sells boots that squeak when you lie
+- [light] has one of everything, none in your size
+- sells maps of places that may not exist
+- keeps the good stock under the counter
+- offers a free sample of everything
+- [light] opens at noon, on principle
+- [light] has a sign: NO REFUNDS, NO ARGUING
+- is half shop, half museum
+- smells wonderful from across the street
+- [light] sells by weight, including the bag
+- [light] has a cat that guards the till
+- [light] changes its prices with the owner's mood
+- takes trades as well as coin
+- sells candles that burn in colors
+- [light] is having a closing-down sale, again
+- has a queue out the door, for once
+- [light] keeps a parrot that shouts the prices
+- has a back room nobody may enter
+- [light] sells lucky charms, luck not included
+- stocks things from very far away
+- [light] is so small only one customer fits
+- has shelves to the ceiling and one ladder
+- has a bell that rings before the door opens
+- wraps everything in old love letters
+- gives credit to anyone with an honest face
+- is a cart that never stays put for long
+- mostly repairs its own goods
+- [light] has a sale: buy two, regret three
+- keeps a ledger of every customer, ever
+- shuts the moment the bell tower strikes
+- [dark] sells mourning clothes, made to measure
+- [dark] buys hair and teeth, no questions
+- [dark] sells charms against the plague
+- [dark] has a coffin in every size
+- [dark] sells the belongings of the dead
+- [dark] keeps the shutters closed by day
+- [dark] sells rat poison by the barrel
+- [dark] has a back door to the graveyard
+- [dark] takes payment in favors, or years
+- [dark] sells portraits of the recently dead
+- [dark] keeps a jar of teeth on the counter
+- [dark] sells nothing, yet people still go in
+
+### shop_owner
+- [light] haggles for fun
+- half asleep, sharp eyed
+- new in town
+- a former adventurer
+- counts everything twice
+- [light] talks to the stock
+- the third of that name
+- in debt to a rival
+- deaf to low offers
+- remembers every price ever paid
+- an old soldier, very tidy
+- [light] a child minding the counter
+- a retired thief, mostly
+- nervous around guards
+- [light] sings while measuring
+- suspicious of gold
+- far too generous
+- [dark] recently widowed
+- [light] writes poems on receipts
+- secretly a noble
+- [dark] a former inquisitor
+- [dark] outlived three partners
+- [dark] in the cult's pocket
+- [dark] never steps outside
+- [dark] sells to witches by night
+- [dark] an old grave robber
+- [dark] coughs, and hides it
+- [dark] feared by every child
+- [dark] buried the last owner
+
+### shop_catch
+- half the stock is stolen
+- the scales are weighted
+- none: a real bargain
+- [light] the goods are cursed, mildly
+- it closes tomorrow, for good
+- buys back at a tenth
+- a rival is spying on the shop
+- the best item is not for sale
+- prices double for strangers
+- the landlord wants it shut
+- a lost heir works the till
+- everything is fake but one thing
+- a smuggler hides in the cellar
+- will trade for a favor
+- [light] the cat is the real owner
+- it's a front for the guard
+- [light] one item is very much alive
+- a list of debtors on the wall
+- a famous buyer comes tonight
+- the stock is borrowed, not bought
+- [dark] the goods come from fresh graves
+- [dark] buyers tend to die young
+- [dark] the cellar holds a prisoner
+- [dark] the cult hides its coin here
+- [dark] the owner is long dead
+- [dark] the cloth carries the fever
+- [dark] a witch owns the deed
+- [dark] the mirrors show the dead
+- [dark] debtors vanish, one by one
+- [dark] the coins come back cursed
+- [dark] someone was killed here, unsolved
+- [dark] the dolls move at night
+
+## Job
+
+key: job | color: #7C8CFF | note: work for hire
+
+top: {job}
+line: {job_from}
+gm: Pays: {job_pay}
+gm: Snag: {job_snag}
+
+### job
+- [light] Find a lost goat
+- Guard a wedding
+- Clear the cellar
+- Deliver a parcel
+- Escort a priest
+- Catch a thief
+- Ring the bells
+- Find a ring
+- [light] Rescue a cat
+- Fix the bridge
+- Drive a cart
+- [light] Count the sheep
+- Mind a shop
+- Fetch a doctor
+- Win a contest
+- Return a book
+- Chase off a boar
+- Find a witness
+- Carry a chest
+- [light] Taste the wine
+- [light] Paint a sign
+- Spy on a rival
+- Dig a well
+- Calm a horse
+- Move a statue
+- Track a wolf
+- Light the beacon
+- [light] Sell a cow
+- [light] Wake the hermit
+- Stop a wedding
+- Map the marsh
+- Collect a debt
+- Tutor a prince
+- Hide a letter
+- Guard a vault
+- [light] Find the cook
+- [light] Catch an eel
+- Cross the river
+- [light] Haunt a house
+- [light] Mind the twins
+- [dark] Dig three graves
+- [dark] Guard a corpse
+- [dark] Hunt a witch
+- [dark] Find the body
+- [dark] Burn a house
+- [dark] Break a curse
+- [dark] Bury the plague dead
+- [dark] Escort a coffin
+- [dark] Lay a ghost to rest
+- [dark] Kill the wolf
+- [dark] Steal a skull
+- [dark] Seal a plague house
+- [dark] Rob a tomb
+- [dark] End a blood feud
+- [dark] Silence a witness
+- [dark] Find the cult
+- [dark] Sit with the dying
+- [dark] Watch the graves
+
+### job_from
+- posted by a nervous miller
+- asked in a whisper by the innkeeper
+- shouted by the town crier
+- pinned to the tavern door
+- offered by a very old woman
+- begged by a crying apprentice
+- ordered by the mayor's clerk
+- written in a child's hand
+- left in a sealed letter
+- offered by a stranger in gray
+- asked by a priest, quietly
+- posted by the guard, reward inside
+- requested by a retired knight
+- offered over a game of cards
+- the third notice this month
+- signed with only a thumbprint
+- [light] asked by twin brothers, arguing
+- slipped under a door at night
+- offered by a merchant in a hurry
+- painted on a wall in red
+- [light] asked, oddly, by a crow
+- [light] offered by the baker, with pie
+- pinned up, then torn half down
+- offered by a widow with a lantern
+- asked by a ferryman, mid-river
+- a favor for a friend of a friend
+- [light] posted by the guild, in triplicate
+- [light] asked by a goat herder, urgently
+- whispered by a fortune teller
+- shouted from a window above
+- [dark] asked by a widow at a graveside
+- [dark] written on a coffin lid
+- [dark] offered by a man the night before his trial
+- [dark] whispered by a dying soldier
+- [dark] posted by the plague warden
+- [dark] asked by a ghost at midnight
+- [dark] sealed with black wax and a tooth
+- [dark] offered by a cult, through a child
+- [dark] scratched into a cell wall
+- [dark] asked by the gravedigger, quietly
+- [dark] found on the body of the last hire
+- [dark] offered by a mourner in a veil
+- [dark] begged by a mother whose child is gone
+- [dark] found nailed to a church door
+- [dark] written in soot on a door
+
+### job_pay
+- ten silver, half now
+- a hot meal and a bed
+- a favor from the mayor
+- [light] a horse, mostly healthy
+- whatever is found
+- a family heirloom
+- gold, and lots of it
+- a map to something better
+- [light] free drinks for a month
+- [light] one copper and a smile
+- a letter of thanks
+- a share of the farm
+- [light] a pie, a large one
+- a seat at the council
+- [light] a sword, slightly bent
+- nothing: they lied
+- double if done by dawn
+- a secret worth knowing
+- [light] a goat
+- [light] a song in your honor
+- [dark] the dead man's boots
+- [dark] a pardon from the rope
+- [dark] a ring, and its curse
+- [dark] the cult's silver
+- [dark] a widow's last coin
+- [dark] your name off a death list
+- [dark] whatever the corpse carries
+- [dark] a plot in the graveyard
+- [dark] a secret that gets people killed
+
+### job_snag
+- someone else took the job too
+- the client is the thief
+- it's much bigger than they said
+- the guard must not know
+- the target is a friend
+- it was tried before, and failed
+- it must be done by tonight
+- the client vanishes
+- a second client wants the opposite
+- it's a test of loyalty
+- the reward is counterfeit
+- [light] a child follows the party
+- it's in the wrong town
+- nothing is quite as described
+- a rival party is a step ahead
+- the weather turns
+- [light] it's all a misunderstanding
+- [light] the client will not stop helping
+- [light] the job is cursed, slightly
+- someone wants it to fail
+- [dark] the client is already dead
+- [dark] the last party never came back
+- [dark] someone has to die for it
+- [dark] the target is the client's son
+- [dark] it's on a plague street
+- [dark] the cult is watching
+- [dark] the dead will not stay buried
+- [dark] the client wants no witnesses
+- [dark] it must be done in the graveyard
+- [dark] the moneylender wants a cut
+- [dark] the reward is blood money
+
+## Ruin
+
+key: ruin | color: #D0C4AC | note: old stones
+
+top: {ruin_word} {ruin_place}
+line: {ruin_feature}
+gm: Inside: {ruin_inside}
+gm: Danger: {ruin_danger}
+
+### ruin_word
+- Sunken
+- Broken
+- Burned
+- Hollow
+- Mossy
+- Silent
+- Leaning
+- Buried
+- Roofless
+- Cracked
+- Ashen
+- Flooded
+- Haunted
+- Crumbling
+- Gray
+- Lost
+- Fallen
+- Ivied
+- Old
+- Ancient
+- Weedy
+- Windy
+- Cold
+- Moonlit
+- Empty
+- Tilted
+- Toppled
+- Gaping
+- Sinking
+- Echoing
+- Faded
+- Misty
+- Sooty
+- Thorny
+- Rusted
+- Hidden
+- Blackened
+- Doorless
+- Restless
+- Frosted
+- [dark] Cursed
+- [dark] Rotting
+- [dark] Forsaken
+- [dark] Wailing
+- [dark] Shrouded
+
+### ruin_place
+- Tower
+- Chapel
+- Keep
+- Mill
+- Abbey
+- Bridge
+- Manor
+- Fort
+- Temple
+- Well
+- Barn
+- Library
+- Gate
+- Wall
+- Hall
+- Crypt
+- Shrine
+- Beacon
+- Theater
+- Market
+- Arena
+- Palace
+- Granary
+- School
+- Forge
+- Garden
+- Mine
+- Harbor
+- Castle
+- Village
+- Cottage
+- Stable
+- Jail
+- Inn
+- Statue
+- Vault
+- Kitchen
+- Bakery
+- Dovecot
+- Pier
+- [dark] Tomb
+- [dark] Gallows
+- [dark] Pyre
+- [dark] Barrow
+
+### ruin_feature
+- a staircase that climbs into nothing
+- one wall still has its painted mural
+- a door with no house behind it
+- bells that ring when the wind is right
+- an orchard grows through the roof
+- someone has been sweeping the floor
+- [light] a statue whose head is missing, and wanted
+- a floor that is a mosaic of the night sky
+- a well that echoes back the wrong words
+- [light] sheep graze inside the great hall
+- a fireplace that is still warm
+- carvings newer than the stones
+- a garden gone wild, roses everywhere
+- a single window with all its glass
+- [light] owls nest in every arch
+- a table set for a feast, long ago
+- a roof that fell in all in one piece
+- a road leads up to it and stops
+- stones that hum on cold nights
+- a pool of perfectly clear water
+- a fresh campfire in the courtyard
+- names scratched into every doorframe
+- [dark] shadows that fall the wrong way
+- a locked chest nobody has opened
+- a bell in the grass, too heavy to lift
+- a tree has swallowed the front gate
+- [dark] the defenders' last letters, unsent
+- an old cart, still loaded
+- a map painted on the ceiling
+- doors that open by themselves at noon
+- [dark] a row of cages, rusted open
+- [dark] bones swept into one neat pile
+- [dark] scratches on the inside of a door
+- [dark] a child's cot by a cold hearth
+- [dark] a burned altar to a nameless god
+- [dark] a long trench, filled in, still raw
+- [dark] graves dug in the great hall
+- [dark] a mirror that shows the room on fire
+- [dark] a confession scratched into the stone
+- [dark] a cellar bricked up from inside
+- [dark] names on a wall, the newest still wet
+- [dark] doors chained from the outside
+- [dark] a pit, and the ladder pulled up
+- [dark] a table set for one, the food rotten
+- [dark] a painted family, faces scratched out
+
+### ruin_inside
+- [light] a family of foxes
+- [light] a hermit with a kettle
+- smugglers' crates
+- a sleeping bear
+- an old library, damp
+- the last guardian, very old
+- a shrine to a forgotten saint
+- a lost child's toys
+- bandits playing dice
+- a trapdoor going down
+- nothing, which is worse
+- a ghost who wants company
+- [light] a painter at work
+- a treasure map, half burned
+- a pilgrim, lost
+- a nest of giant beetles
+- an underground river
+- coins from an old kingdom
+- [light] a wedding party, sheltering
+- [light] a goat, somehow
+- [dark] a corpse, still sitting up
+- [dark] cultists, and their next offering
+- [dark] the plague dead, unburied
+- [dark] the bones of the last party
+- [dark] a witch, very patient
+- [dark] the lord who ordered it, still alive
+- [dark] a sealed coffin, knocking
+- [dark] the town's missing, every one
+- [dark] a weeping child, not alive
+- [dark] an altar, freshly used
+
+### ruin_danger
+- the floor gives way
+- falling stones
+- a guardian who never sleeps
+- it floods at high tide
+- [light] bees, many bees
+- the way in closes behind you
+- unfriendly squatters
+- a trap left by the builders
+- stairs that crumble underfoot
+- echoes that call for help
+- thick fog, easy to get lost
+- [dark] something hungry in the cellar
+- a curse on anyone who takes a stone
+- walls that lean further each hour
+- lightning strikes the tower
+- [light] a bored spirit full of tricks
+- brambles that snag and hold
+- a rival party has made camp
+- the bridge out is rotten
+- [light] none, which is suspicious
+- [dark] the dead walk at dusk
+- [dark] the plague still lingers
+- [dark] a curse that takes the eldest
+- [dark] a guardian sworn to kill the living
+- [dark] the ghost wants a body
+- [dark] cultists guard it
+- [dark] the last party, turned
+- [dark] poisoned water in the well
+- [dark] a witch's hex on the door
+- [dark] shadows that hunt alone
+- [dark] a grave opens under you
+- [dark] voices that lure you down
+
+## Monster
+
+key: monster | color: #FF66E0 | note: beast & habit
+
+top: {monster_look} {monster_kind}
+line: {monster_habit}
+gm: Weak to: {monster_weak}
+gm: Wants: {monster_wants}
+
+### monster_look
+- Giant
+- Tiny
+- Furry
+- Slimy
+- Glowing
+- [light] Grumpy
+- Shaggy
+- Spotted
+- Striped
+- Bald
+- [light] Sleepy
+- Bog
+- Swamp
+- Frost
+- Cave
+- Ash
+- Iron
+- Copper
+- Paper
+- Clay
+- Glass
+- Smoky
+- [light] Fluffy
+- Horned
+- Bristly
+- Lumpy
+- Pale
+- Masked
+- Sneaky
+- [light] Shy
+- [light] Weepy
+- [light] Vain
+- Greedy
+- [light] Polite
+- [light] Nosy
+- Tusked
+- Prickly
+- [light] Wobbly
+- Dusty
+- [light] Moody
+- [dark] Rotting
+- [dark] Gaunt
+- [dark] Grave
+- [dark] Plague
+- [dark] Drowned
+- [dark] Starving
+- [dark] Wailing
+- [dark] Bloated
+- [dark] Hollow
+- [dark] Ghostly
+- [dark] Corpse
+- [dark] Bone
+- [dark] Cursed
+- [dark] Eyeless
+- [dark] Shadow
+- [dark] Carrion
+- [dark] Crypt
+- [dark] Mournful
+
+### monster_kind
+- Toad
+- Troll
+- Goat
+- Eel
+- Moth
+- Wolf
+- Bear
+- Crab
+- Snail
+- Badger
+- Serpent
+- Bat
+- Boar
+- Heron
+- Ogre
+- Imp
+- Sprite
+- Hound
+- Beetle
+- Slug
+- Spider
+- Owl
+- Lizard
+- Rat
+- Worm
+- Newt
+- Golem
+- Bogle
+- Ram
+- Pike
+- Gull
+- Weasel
+- Mole
+- Stag
+- Hare
+- Squid
+- Vulture
+- Turtle
+- Cat
+- Mantis
+- [dark] Hag
+- [dark] Wraith
+- [dark] Ghoul
+
+### monster_habit
+- [light] hoards spoons and hates whistling
+- only hunts on market days
+- [light] sings to itself, badly
+- follows travelers at a polite distance
+- [light] steals hats, never heads
+- sleeps under the busiest bridge
+- [light] is terrified of geese
+- [light] eats nothing but turnips, loudly
+- [light] collects shiny buttons
+- counts its teeth every night
+- copies voices it has heard
+- guards a single golden egg
+- comes out only when it rains
+- leaves muddy footprints on rooftops
+- [light] has been seen reading
+- trades riddles for safe passage
+- burrows under the village green
+- will not cross running water
+- loves music, hates bad singing
+- [light] smells faintly of cinnamon
+- [light] is the size of a horse, and as nervous
+- [light] leaves odd gifts on doorsteps
+- [light] steals laundry off washing lines
+- [light] sneezes sparks when cross
+- is never seen, only heard chewing
+- [light] lives in a well and complains
+- [light] has a weakness for pies
+- was once somebody's pet
+- [light] only fights when laughed at
+- [light] chases carts, like a dog
+- [dark] calls out in the voices of the dead
+- [dark] digs up fresh graves
+- [dark] takes one child each winter
+- [dark] nests in the old plague pits
+- [dark] follows funerals home
+- [dark] drags its prey into the bog
+- [dark] feeds only on grief
+- [dark] knocks three times at the door
+- [dark] has eaten the last three hunters
+- [dark] hides among the graves
+- [dark] wears a crown of finger bones
+- [dark] hunts only those who walk alone
+
+### monster_weak
+- salt
+- loud music
+- a kind word
+- bright light
+- cold iron
+- [light] being ignored
+- its own reflection
+- [light] honey cakes
+- ringing bells
+- running water
+- [light] flattery
+- a riddle it can't answer
+- [light] the smell of onions
+- [light] being tickled
+- silver spoons
+- a lullaby
+- its true name
+- mud in its eyes
+- sunrise
+- nothing anyone has found
+- [dark] grave dirt in its mouth
+- [dark] a widow's tears
+- [dark] the bell for the dead
+- [dark] its own bones, burned
+- [dark] blessed ash
+- [dark] a murderer's confession
+- [dark] its name, said at its grave
+- [dark] a coffin nail
+- [dark] fire from a funeral pyre
+- [dark] the name of its first victim
+
+### monster_wants
+- to be left alone
+- its stolen egg back
+- a friend
+- [light] the miller's cheese
+- revenge on a farmer
+- a warm place to sleep
+- to go home
+- shiny things
+- [light] to be famous
+- [light] every pie in town
+- [light] an apology
+- [light] a hat that fits
+- its lost voice back
+- the bridge to itself
+- a quiet spring
+- [light] to learn to read
+- the bell tower's bell
+- someone to talk to
+- dinner, which could be you
+- [light] to win a contest
+- [dark] the firstborn of the village
+- [dark] the bones of its mother
+- [dark] to be buried properly
+- [dark] the warmth of the living
+- [dark] the bellmaker who cast it
+- [dark] every child's name
+- [dark] company in the grave
+- [dark] revenge on the whole town
+- [dark] the cult that called it up
+
+## Town
+
+key: town | color: #C8A060 | note: village & woes
+
+top: {town_first}{town_last}
+line: known for {town_known}
+gm: Trouble: {town_trouble}
+gm: Leader: {town_leader}
+gm: Secret: {town_secret}
+
+### town_first
+- Mill
+- Oak
+- Thorn
+- Brook
+- Elder
+- Fen
+- Holly
+- Stone
+- Marsh
+- Salt
+- Briar
+- Hay
+- [light] Pudding
+- [light] Goose
+- [light] Muddle
+- [light] Honey
+- [light] Cuckoo
+- [light] Turnip
+- [light] Puddle
+- [light] Dumpling
+- [dark] Grave
+- [dark] Gallow
+- [dark] Mourn
+- [dark] Crow
+- [dark] Black
+- [dark] Wither
+- [dark] Bleak
+- [dark] Dread
+- [dark] Grim
+
+### town_last
+- ford
+- bury
+- wick
+- mere
+- stead
+- holm
+- by
+- ton
+- well
+- dale
+- ham
+- cross
+- field
+- [light] bottom
+- [light] puddle
+- [light] dribble
+- [light] wallop
+- [light] crumb
+- [light] sniffle
+- [light] bumble
+- [light] nibble
+- [dark] grave
+- [dark] fall
+- [dark] hollow
+- [dark] pit
+- [dark] barrow
+- [dark] moor
+- [dark] gloom
+- [dark] mire
+
+### town_known
+- its wool fair
+- a bridge older than the kingdom
+- a bell heard for miles
+- cider strong enough to strip paint
+- its market on the green
+- a well that never runs dry
+- a lord who never visits
+- its salt pans
+- the best rope in the valley
+- a road that every army takes
+- [light] a pie-eating contest, held weekly
+- [light] a goose who is the mayor
+- [light] arguing about one bridge for a century
+- [light] the worst choir in the land
+- [light] a pumpkin as big as a cart
+- [light] a statue of a very brave sheep
+- [light] feathers in every hat, by law
+- [light] a feud over a hedge
+- [light] a scarecrow that wins prizes
+- [light] cheese that can be smelled from the road
+- [dark] a burning every market day
+- [dark] the plague year nobody mentions
+- [dark] children who vanish in the fog
+- [dark] graves that outnumber the living
+- [dark] a lord who taxes the dead
+- [dark] a mine that took half the men
+- [dark] the pyre on the hill
+- [dark] a well nobody drinks from
+- [dark] a curse on every firstborn son
+- [dark] black cloth on every door
+- [dark] wolves that come down in winter
+- [dark] a bell that tolls for each death
+
+### town_trouble
+- the bridge is down
+- bandits on the road
+- the harvest failed
+- a feud between two families
+- the river is rising
+- taxes doubled this year
+- the well is drying up
+- a fire last week
+- strangers buying land
+- [light] a goose holds the bridge
+- [light] the mayor lost the town key
+- [light] a pig won the election
+- [light] the baker and brewer at war
+- [light] the bell is stuck on noon
+- [light] the prize cheese is missing
+- [light] sheep in the council hall
+- [light] two weddings, one cake
+- [dark] the plague has come
+- [dark] children are vanishing
+- [dark] the dead won't stay buried
+- [dark] wolves took the shepherd
+- [dark] a cult rules at night
+- [dark] the mine took twelve men
+- [dark] a funeral every week
+- [dark] a curse on the crops
+- [dark] the lord's men took the grain
+- [dark] a killer walks free
+- [dark] fever in every house
+
+### town_leader
+- an old headwoman
+- a nervous mayor
+- the miller, by default
+- a council of five
+- a retired soldier
+- a merchant family
+- a young lady of the manor
+- a stern magistrate
+- the oldest farmer alive
+- [light] a goat, officially
+- [light] whoever holds the big spoon
+- [light] a mayor, aged eleven
+- [light] a council that never agrees
+- [light] the loudest farmer
+- [light] twin brothers, taking turns
+- [light] the baker, who bribes in buns
+- [light] an old dog, by tradition
+- [dark] a lord nobody has seen
+- [dark] the magistrate
+- [dark] a priest of a hungry god
+- [dark] a cult in plain clothes
+- [dark] a cruel steward
+- [dark] a dead man, still obeyed
+- [dark] the gravedigger, oddly
+- [dark] a sheriff on the take
+- [dark] the last of an old family
+- [dark] a widow who buried rivals
+
+### town_secret
+- the founders were smugglers
+- the treasury is empty
+- the mayor is not the real mayor
+- a tunnel runs under the green
+- the well hides a river below
+- the lord sold the town long ago
+- the chapel silver is fake
+- half the town owes the miller
+- [light] the town hero was a goat
+- [light] the famous pie is stolen
+- [light] the town is on no map
+- [light] the statue was meant for elsewhere
+- [light] the ghost is the baker in a sheet
+- [light] the mayor can't read
+- [light] the charter is a recipe
+- [light] the feud began over a hat
+- [dark] it was built on a plague pit
+- [dark] the marsh is paid in children
+- [dark] the dead are buried face down
+- [dark] all know who killed the lord
+- [dark] the last mayor is in the well
+- [dark] the whole town died years ago
+- [dark] the elders serve a cult
+- [dark] the last mayor never left the cellar
+- [dark] the lord has been dead for years
+
+## Room
+
+key: room | color: #8EA0B4 | note: dungeon room
+
+top: {room}
+line: {room_odd}
+gm: Hidden: {room_hidden}
+gm: Trap: {room_trap}
+gm: Way on: {room_way}
+
+### room
+- Guard room
+- Kitchen
+- Library
+- Armory
+- Storeroom
+- Chapel
+- Treasury
+- Well room
+- Throne room
+- Barracks
+- Wine cellar
+- Great hall
+- Workshop
+- Stairwell
+- Study
+- Cistern
+- [light] Larder
+- [light] Laundry
+- [light] Music room
+- [light] Pigeon loft
+- [light] Cheese store
+- [light] Toy room
+- [light] Ballroom
+- [light] Bath house
+- [light] Pantry
+- [dark] Crypt
+- [dark] Bone room
+- [dark] Burial vault
+- [dark] Altar room
+- [dark] Embalming room
+- [dark] Plague ward
+- [dark] Prison cells
+- [dark] Gallows yard
+- [dark] Oubliette
+- [dark] Mourning hall
+- [dark] Sealed tomb
+- [dark] Pit room
+
+### room_odd
+- a table set for twelve
+- a door painted on the wall
+- a cold draft from nowhere
+- a pool of still black water
+- a pile of rusted keys
+- a statue facing the wall
+- footprints that stop mid-room
+- a lantern, still lit
+- a chair in the middle, facing the door
+- strings of bells across the ceiling
+- a chest with no lock
+- a tapestry of this very room
+- [light] a goat eating a tapestry
+- [light] a skeleton in a party hat
+- [light] a sign: PLEASE WIPE YOUR FEET
+- [light] a cat asleep on a throne
+- [light] a pot of stew, still hot
+- [light] a portrait that winks
+- [light] a mop that sweeps by itself
+- [light] a bard tied up, still singing
+- [light] a frog wearing a tiny crown
+- [dark] a body propped in a chair
+- [dark] scratches on the inside of the door
+- [dark] a row of empty coffins
+- [dark] chains on the wall, worn smooth
+- [dark] bones sorted into neat piles
+- [dark] a mirror covered in black cloth
+- [dark] a wall of names, all crossed out
+- [dark] dark stains in the floor's grooves
+- [dark] a fresh grave dug in the floor
+- [dark] candles round a dark stain
+- [dark] a cradle rocking by itself
+- [dark] a handprint in ash on the wall
+
+### room_hidden
+- a key under a loose stone
+- a door behind a shelf
+- coins in an old boot
+- a map up the chimney
+- a lever in the floor
+- a diary under the bed
+- a spyhole to the next room
+- a sword in the rafters
+- a tunnel behind the barrels
+- [light] a very old, very good cheese
+- [light] a lost lapdog
+- [light] a love letter, badly spelled
+- [light] a jar of pickled eggs
+- [light] a sleeping hedgehog
+- [light] a stash of cakes
+- [light] a jester's spare hat
+- [light] a book of awful poems
+- [dark] a body behind the wall
+- [dark] bones bricked into the wall
+- [dark] a cult's list of offerings
+- [dark] a contract signed in blood
+- [dark] a ghost in the wardrobe
+- [dark] a drowned man's last letter
+- [dark] a jar of teeth
+- [dark] a cursed blade
+- [dark] a sealed coffin
+- [dark] the last party's packs
+
+### room_trap
+- a pit under the rug
+- a falling portcullis
+- a tripwire and a bell
+- darts from the walls
+- a swinging log
+- a door that locks behind
+- a floor that tilts
+- a ceiling that drops slowly
+- none: just a creaky floor
+- [light] a bucket of cold soup
+- [light] a flour bomb over the door
+- [light] a goose in a cupboard
+- [light] a floor of marbles
+- [light] a net and a sign: GOTCHA
+- [light] a floor that squeaks a tune
+- [light] glue on the chair seat
+- [light] a lock that insults you
+- [dark] a pit full of old bones
+- [dark] poison on the door handle
+- [dark] a cage that drops
+- [dark] gas that brings nightmares
+- [dark] a curse on the threshold
+- [dark] a well that pulls you down
+- [dark] chains that grab the ankle
+- [dark] a hungry thing in the walls
+- [dark] a room that floods fast
+
+### room_way
+- a door to the east
+- stairs going down
+- a narrow crawlway
+- a rope ladder up
+- a locked iron gate
+- a sunken passage
+- a bridge over a chasm
+- a door with three locks
+- a gap behind the tapestry
+- [light] a laundry chute
+- [light] a cramped dumbwaiter
+- [light] a door marked NOT A DOOR
+- [light] a slide into the cellar
+- [light] a door that wants a joke
+- [light] a cat flap, quite large
+- [light] through the cold oven
+- [light] a painted door that opens
+- [dark] through the crypt
+- [dark] down a well of bones
+- [dark] a door of coffin wood
+- [dark] past the bone pit
+- [dark] a tunnel clawed from earth
+- [dark] down into dark water
+- [dark] a mouth carved in stone
+- [dark] behind the altar
+- [dark] a stair stained dark

@@ -1,0 +1,164 @@
+{
+  "format_version": 1,
+  "version": 5,
+  "fields": {
+    "sounds": {
+      "type": "boolean",
+      "label": "Sounds",
+      "description": "A rattle and chime for each roll, a quill scratch when the rest of a roll is rolled again.",
+      "default": true
+    },
+    "lights": {
+      "type": "boolean",
+      "label": "Status lights",
+      "description": "One short blink in the table's color as each roll lands.",
+      "default": true
+    },
+    "scroll": {
+      "type": "enum",
+      "label": "Scroll speed",
+      "description": "How fast a second line that is too long for the front display moves.",
+      "options": [
+        {
+          "value": "slow",
+          "label": "Slow"
+        },
+        {
+          "value": "medium",
+          "label": "Medium"
+        },
+        {
+          "value": "fast",
+          "label": "Fast"
+        }
+      ],
+      "default": "medium"
+    },
+    "intro": {
+      "type": "boolean",
+      "label": "Intro",
+      "description": "A short scene as the app opens: in through a tavern's door to a table of strangers, and a toast. Any button skips it.",
+      "default": true
+    },
+    "show_tips": {
+      "type": "enum",
+      "label": "Show tips",
+      "description": "Once: the tips show the first time the app opens. Always: they show every time it opens.",
+      "options": [
+        {
+          "value": "once",
+          "label": "Once"
+        },
+        {
+          "value": "always",
+          "label": "Always"
+        }
+      ],
+      "default": "once"
+    },
+    "tone": {
+      "type": "enum",
+      "label": "Tone",
+      "description": "What the tables roll. Light: funny and warm. Dark: grim and eerie, never explicit. Both: a mix of the two.",
+      "options": [
+        {
+          "value": "light",
+          "label": "Light"
+        },
+        {
+          "value": "both",
+          "label": "Both"
+        },
+        {
+          "value": "dark",
+          "label": "Dark"
+        }
+      ],
+      "default": "both"
+    },
+    "table_name": {
+      "type": "boolean",
+      "label": "Name table",
+      "description": "Show the Name table in the picker. With every table off, all of them show.",
+      "default": true
+    },
+    "table_char": {
+      "type": "boolean",
+      "label": "NPC table",
+      "description": "Show the NPC table in the picker. With every table off, all of them show.",
+      "default": true
+    },
+    "table_tavern": {
+      "type": "boolean",
+      "label": "Tavern table",
+      "description": "Show the Tavern table in the picker. With every table off, all of them show.",
+      "default": true
+    },
+    "table_rumor": {
+      "type": "boolean",
+      "label": "Rumor table",
+      "description": "Show the Rumor table in the picker. With every table off, all of them show.",
+      "default": true
+    },
+    "table_weather": {
+      "type": "boolean",
+      "label": "Weather table",
+      "description": "Show the Weather table in the picker. With every table off, all of them show.",
+      "default": true
+    },
+    "table_loot": {
+      "type": "boolean",
+      "label": "Loot table",
+      "description": "Show the Loot table in the picker. With every table off, all of them show.",
+      "default": true
+    },
+    "table_trouble": {
+      "type": "boolean",
+      "label": "Trouble table",
+      "description": "Show the Trouble table in the picker. With every table off, all of them show.",
+      "default": true
+    },
+    "table_road": {
+      "type": "boolean",
+      "label": "Road table",
+      "description": "Show the Road table in the picker. With every table off, all of them show.",
+      "default": true
+    },
+    "table_shop": {
+      "type": "boolean",
+      "label": "Shop table",
+      "description": "Show the Shop table in the picker. With every table off, all of them show.",
+      "default": true
+    },
+    "table_job": {
+      "type": "boolean",
+      "label": "Job table",
+      "description": "Show the Job table in the picker. With every table off, all of them show.",
+      "default": true
+    },
+    "table_ruin": {
+      "type": "boolean",
+      "label": "Ruin table",
+      "description": "Show the Ruin table in the picker. With every table off, all of them show.",
+      "default": true
+    },
+    "table_monster": {
+      "type": "boolean",
+      "label": "Monster table",
+      "description": "Show the Monster table in the picker. With every table off, all of them show.",
+      "default": true
+    },
+    "table_town": {
+      "type": "boolean",
+      "label": "Town table",
+      "description": "Show the Town table in the picker. With every table off, all of them show.",
+      "default": true
+    },
+    "table_room": {
+      "type": "boolean",
+      "label": "Room table",
+      "description": "Show the Room table in the picker. With every table off, all of them show.",
+      "default": true
+    }
+  }
+}
