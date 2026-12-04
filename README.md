@@ -8,7 +8,7 @@ wheel to the table you need and press Start.
   down at a table with a dwarf, an elf, a wizard and an orc, where the drinks meet in a toast; then the title drops
   in on a signboard (about seven seconds, with sound). Any button skips it; the Intro setting turns it off.
 - Fourteen tables: **Name**, **NPC**, **Tavern**, **Rumor**, **Weather**, **Loot**, **Trouble**, **Road**,
-  **Shop**, **Job**, **Ruin**, **Monster**, **Town** and **Room** (a dungeon room). More than 2,700 hand-written
+  **Shop**, **Job**, **Ruin**, **Monster**, **Town** and **Room** (a dungeon room). More than 2,700 original
   entries, combined for each roll, so results almost never repeat.
 - A **Tone** setting: Light (funny and warm), Dark (grim and eerie, never explicit) or Both. Each table can be
   switched off in the settings, so the wheel only passes the tables your game uses.

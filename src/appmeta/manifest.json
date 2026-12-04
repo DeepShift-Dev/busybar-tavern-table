@@ -2,7 +2,7 @@
   "format_version": 1,
   "id": "io.github.deepshift-dev.tavern",
   "name": "Tavern Table",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "api_version": "27.14.0",
   "description": "A game master's improv generator: names, characters, taverns, rumors, weather, loot and more.",
   "author": "DeepShift-Dev",

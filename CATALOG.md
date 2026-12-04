@@ -22,8 +22,7 @@ tavern's name on the front, while the back shows you its keeper, its menu and th
 - **Town**: a village with a name, what it is known for, its trouble, its leader and its secret
 - **Room**: the next room of a dungeon, something odd in it, what is hidden, the trap and the way on
 
-More than 2,700 hand-written entries are combined for each roll, so the same result almost never comes twice.
-Everything is original and written for this app.
+More than 2,700 original entries are combined for each roll, so the same result almost never comes twice.
 
 ## Light, dark, or both
 
@@ -52,7 +51,7 @@ table your game does not use, and the wheel skips it.
   button skips it
 - A die tumbles across the display in each table's own color, lands with a rattle and a chime, and turns into
   the table's emblem: a tankard, a chest, a signpost, a horned beast
-- The status lights blink once as each roll lands
+- **Status light**: one blink in the table's color as each new roll lands (turn it off with **Status lights**)
 - Your last rolls are kept between sessions, and listed on the back display behind the tables
 
 ## Settings

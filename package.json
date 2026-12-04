@@ -1,7 +1,7 @@
 {
   "name": "tavern-table",
   "private": true,
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "A game master's improv generator: names, characters, taverns, rumors, weather, loot and more.",
   "author": "DeepShift-Dev",
   "type": "module",
